@@ -2,8 +2,9 @@
 
 | Nombre | Rol USM |
 | --- | --- |
-| Nombre Apellido A | 20XXXXXXX-X |
-| Nombre Apellido B | 20XXXXXXX-X |
 | Joaquín Navarro Mitchell | 202173125-3 |
+| Vicente Vizcarra Rubio | 202173036-2 |
+| Nombre Apellido C | 20XXXXXXX-X |
+
 
 Informe: `informe/INFORME.md` (fuente) e `informe/INFORME.pdf` (entregado en Aula).
