@@ -6,5 +6,6 @@
 | Vicente Vizcarra Rubio | 202173036-2 |
 | Felipe Zagal Rojas | 202121082-2 |
 
+El informe tiene una [fuente LaTeX](informe/INFORME.tex) y un [PDF de entrega](informe/INFORME.pdf).
 
-Informe: [fuente Markdown](informe/INFORME.md) y [versión PDF](informe/INFORME.pdf).
+Para regenerar el PDF, ejecuta `tectonic INFORME.tex` desde la carpeta `informe`.

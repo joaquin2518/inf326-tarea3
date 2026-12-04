@@ -15,4 +15,5 @@
 
 ## Cierre
 
+- El PDF de entrega se compiló desde `informe/INFORME.tex`. Conserva las 13 páginas, las tablas y las figuras de la versión revisada.
 - Felipe revisó el PDF y se encarga de subirlo a Aula. El plazo oficial vence el domingo 6 de diciembre a las 23:59.
