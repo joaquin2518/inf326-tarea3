@@ -15,5 +15,4 @@
 
 ## Cierre
 
-- Joaquín y Felipe revisan el PDF en los turnos que indica el plan.
-- Vicente reúne las correcciones, usa el nombre de archivo indicado por el ayudante y sube el PDF a Aula antes de las 18:00 del domingo 6 de diciembre, según el horario del equipo.
+- Felipe revisó el PDF y se encarga de subirlo a Aula. El plazo oficial vence el domingo 6 de diciembre a las 23:59.
