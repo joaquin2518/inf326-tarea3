@@ -4,7 +4,7 @@
 | --- | --- |
 | Joaquín Navarro Mitchell | 202173125-3 |
 | Vicente Vizcarra Rubio | 202173036-2 |
-| Nombre Apellido C | 20XXXXXXX-X |
+| Felipe Zagal Rojas | 202121082-2 |
 
 
-Informe: `informe/INFORME.md` (fuente) e `informe/INFORME.pdf` (entregado en Aula).
+Informe: [fuente Markdown](informe/INFORME.md) y [versión PDF](informe/INFORME.pdf).
